@@ -1,0 +1,9 @@
+{
+  "name": "Smart Rural Shop",
+  "short_name": "Rural Shop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#16794c",
+  "icons": []
+}
